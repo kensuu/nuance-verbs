@@ -11,6 +11,15 @@
 - 学習状態は localStorage に保存（ログイン不要・外部API不使用）
 - 教材データは `data/verbs.json`
 
+## 公開URL（PWA）
+
+**https://kensuu.github.io/nuance-verbs/**
+
+- スマホのChromeで開き「ホーム画面に追加」するとアプリとして使える
+- GitHub Pages + GitHub Actions で自動デプロイ（[.github/workflows/deploy.yml](.github/workflows/deploy.yml)）
+- `main` に push すると約1分で本番に反映される
+- リポジトリ: https://github.com/kensuu/nuance-verbs
+
 ## 起動方法
 
 ```bash
