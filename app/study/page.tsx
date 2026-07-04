@@ -253,7 +253,7 @@ function StudyInner() {
           {current.verb.common_patterns.length > 0 && (
             <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
               <div className="mb-2 text-sm font-bold text-slate-700">
-                よく使う形（チャンクで覚える・タップで読み上げ）
+                よく使う形（タップで読み上げ＆解説）
               </div>
               <PatternChips patterns={current.verb.common_patterns} />
             </div>

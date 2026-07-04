@@ -86,7 +86,7 @@ export default async function VerbDetailPage({
       <section className="rounded-2xl border-2 border-indigo-200 bg-indigo-50/50 p-4 shadow-sm">
         <div className="mb-2 flex items-center gap-1.5 text-sm font-bold text-indigo-700">
           <span aria-hidden>🧩</span>
-          <span>よく使う形（チャンクで覚える・タップで読み上げ）</span>
+          <span>よく使う形（タップで読み上げ＆解説）</span>
         </div>
         <PatternChips patterns={verb.common_patterns} tone="indigo" size="md" />
       </section>

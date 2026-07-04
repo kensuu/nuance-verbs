@@ -151,13 +151,36 @@ function neutralPastOf(neutral: string): string | undefined {
 // 派生カード生成
 // ------------------------------------------------------------
 
+/**
+ * 中立動詞に置き換えた文が英語として自然かの簡易チェック。
+ * say / look / go は続く語の型が限られるため、ホワイトリスト外なら中立文を出さない。
+ * （例: "He said for help." "He looked the room." "They went the country." を防ぐ）
+ */
+const NEUTRAL_NEXT_WHITELIST: Record<string, string[]> = {
+  said: ["the", "a", "an", "that", "something", "nothing", "it", "his", "her", "my", "your", "their", "our", ""],
+  looked: ["at", "into", "through", "around", "out", "over", "toward", "away", "up", "down", "back", ""],
+  went: ["into", "out", "to", "down", "up", "across", "through", "around", "from", "off", "away", "toward", "past", "along", "back", "home", "outside", "inside", ""],
+};
+
+function neutralSoundsNatural(neutralPast: string, sentence: string): boolean {
+  const allow = NEUTRAL_NEXT_WHITELIST[neutralPast];
+  if (!allow) return true; // ルールが無い動詞はそのまま許可
+  const m = sentence.match(new RegExp(`\\b${neutralPast}\\b[\\s,.!?"']*([A-Za-z']*)`));
+  const next = (m?.[1] ?? "").toLowerCase();
+  if (next.endsWith("ly")) return true; // 副詞（softly など）は自然
+  return allow.includes(next);
+}
+
 /** noticing カード：neutral 文 と nuanced 文 を対比 */
 export function buildNoticingCard(verb: Verb): Card {
   const nuanced = verb.example_en;
   const neutralPast = neutralPastOf(verb.neutral);
   let neutralSentence: string | undefined;
   if (neutralPast && verb.past && nuanced.includes(verb.past)) {
-    neutralSentence = nuanced.replace(verb.past, neutralPast);
+    const candidate = nuanced.replace(verb.past, neutralPast);
+    if (neutralSoundsNatural(neutralPast, candidate)) {
+      neutralSentence = candidate;
+    }
   }
   const neutralBase = norm(verb.neutral).split(/[\s/]+/)[0];
   const difference = `中立的な ${neutralBase} に対し、${verb.lemma} は「${verb.core_ja}」。${verb.nuance_ja}`;
