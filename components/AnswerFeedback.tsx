@@ -14,6 +14,7 @@ import { NoticingCard } from "./NoticingCard";
 import { GradeButtons } from "./GradeButtons";
 import { SpeakButton } from "./SpeakButton";
 import { PatternChips } from "./PatternChips";
+import { RegisterNote } from "./RegisterNote";
 
 /** 間違えた選択肢について「なぜそれではないか」を作る */
 function wrongChoiceReason(verb: Verb, chosenVerbId?: string): string | null {
@@ -170,6 +171,9 @@ export function AnswerFeedback({
           <PatternChips patterns={verb.common_patterns} />
         </div>
       )}
+
+      {/* 話し言葉では？（使用域） */}
+      <RegisterNote verb={verb} />
 
       {/* 8: Grade */}
       <div className="pt-1">

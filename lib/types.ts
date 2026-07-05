@@ -101,6 +101,17 @@ export interface MinimalPair {
   difference_ja: string;
 }
 
+/** 使用域（話し言葉/書き言葉） */
+export type RegisterLevel = "spoken" | "both" | "written";
+
+/** 「話し言葉では？」情報（data/register.json から結合） */
+export interface RegisterInfo {
+  level: RegisterLevel;
+  note_ja: string;
+  /** 会話での自然な言い方の例 */
+  spoken_en?: string;
+}
+
 /** 動詞エントリ */
 export interface Verb {
   id: string;
@@ -123,6 +134,8 @@ export interface Verb {
   minimal_pairs: MinimalPair[];
   acceptable_answers: string[];
   cards: Card[];
+  /** 使用域情報（verbs.json とは別の data/register.json から実行時に結合） */
+  register?: RegisterInfo;
 }
 
 /** カテゴリ */

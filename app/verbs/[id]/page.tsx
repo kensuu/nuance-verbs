@@ -8,6 +8,7 @@ import { NoticingCard } from "@/components/NoticingCard";
 import { VerbMasteryInfo } from "@/components/VerbMasteryInfo";
 import { SpeakButton } from "@/components/SpeakButton";
 import { PatternChips } from "@/components/PatternChips";
+import { RegisterNote } from "@/components/RegisterNote";
 
 // 静的生成：全動詞ぶんのページを用意
 export function generateStaticParams() {
@@ -105,6 +106,9 @@ export default async function VerbDetailPage({
           <SpeakButton text={verb.example_en} size="sm" />
         </div>
       </section>
+
+      {/* 話し言葉では？（使用域） */}
+      <RegisterNote verb={verb} />
 
       {/* Production 例（この語で英作文する練習の見本） */}
       <section className="rounded-2xl border border-emerald-200 bg-white p-4 shadow-sm">

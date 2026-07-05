@@ -1,0 +1,542 @@
+{
+  "whisper": {
+    "level": "spoken",
+    "note_ja": "会話でも日常語。「ささやく」はこれ一択でOK。",
+    "spoken_en": "Why are you whispering?"
+  },
+  "mutter": {
+    "level": "both",
+    "note_ja": "「Stop muttering.（ボソボソ言わないの）」のような使い方は会話でも自然。ただし「\"...,\" he muttered」の伝達タグは小説の描写寄りで、会話では say＋様子で言うことが多い。",
+    "spoken_en": "He said something under his breath."
+  },
+  "murmur": {
+    "level": "written",
+    "note_ja": "小説の常連。会話では whisper を使うか「小さい声で言った」と表すのが普通。",
+    "spoken_en": "She said it really quietly."
+  },
+  "shout": {
+    "level": "spoken",
+    "note_ja": "超日常語。怒鳴らないで！は Stop shouting! でOK。",
+    "spoken_en": "Stop shouting!"
+  },
+  "yell": {
+    "level": "spoken",
+    "note_ja": "特に米口語で日常的。yell at 人（怒鳴る・叱る）は会話頻出。",
+    "spoken_en": "My mom yelled at me for being late."
+  },
+  "snap": {
+    "level": "both",
+    "note_ja": "snap at 人（ついきつく当たる）は会話で超自然（Sorry I snapped at you.＝きつく言ってごめん）。一方「\"...,\" she snapped」の伝達タグは小説寄りで、会話でエピソードを話すなら様子＋say で言うのが普通。",
+    "spoken_en": "She got really annoyed and said, \"Don't touch that!\""
+  },
+  "blurt": {
+    "level": "both",
+    "note_ja": "I just blurted it out（つい言っちゃった）は会話でも使う。伝達タグとしては書き言葉寄り。",
+    "spoken_en": "I just blurted it out without thinking."
+  },
+  "boast": {
+    "level": "written",
+    "note_ja": "会話では brag が圧倒的に普通。boast は書き言葉・ニュース寄り。",
+    "spoken_en": "He's always bragging about his new car."
+  },
+  "complain": {
+    "level": "spoken",
+    "note_ja": "日常語。文句・クレームの話はこれでOK。",
+    "spoken_en": "She's always complaining about the noise."
+  },
+  "insist": {
+    "level": "spoken",
+    "note_ja": "会話でも普通。「どうしてもって言い張るから」の感じが1語で出る。",
+    "spoken_en": "She insisted on paying."
+  },
+  "ask": {
+    "level": "spoken",
+    "note_ja": "超基本語。会話・書き言葉どちらでも中心になる。",
+    "spoken_en": "Can I ask you something?"
+  },
+  "reply": {
+    "level": "both",
+    "note_ja": "動詞としては少し硬め。会話では answer や、メール・メッセージなら write back / text back が自然。",
+    "spoken_en": "He never texted me back."
+  },
+  "admit": {
+    "level": "spoken",
+    "note_ja": "I have to admit...（正直に言うと）は会話の定番。",
+    "spoken_en": "I have to admit, you were right."
+  },
+  "warn": {
+    "level": "spoken",
+    "note_ja": "I warned you!（言ったでしょ！）など会話で普通に使う。",
+    "spoken_en": "I warned you!"
+  },
+  "glance": {
+    "level": "both",
+    "note_ja": "会話でも使えるが、くだけた場面では take a (quick) look のほうがよく出る。",
+    "spoken_en": "I took a quick look at my phone."
+  },
+  "stare": {
+    "level": "spoken",
+    "note_ja": "Stop staring!（ジロジロ見ないで）など会話で超日常。",
+    "spoken_en": "Stop staring at me!"
+  },
+  "glare": {
+    "level": "both",
+    "note_ja": "会話では give 人 a dirty look（にらむ）という言い方も同じくらいよく使う。",
+    "spoken_en": "She gave me a dirty look."
+  },
+  "gaze": {
+    "level": "written",
+    "note_ja": "小説・歌詞の常連。会話では just look / stare で十分なことが多い。",
+    "spoken_en": "He was just staring up at the stars."
+  },
+  "peek": {
+    "level": "spoken",
+    "note_ja": "No peeking!（見ちゃダメ！）、take a peek（ちら見する）など会話で活躍。",
+    "spoken_en": "No peeking!"
+  },
+  "peer": {
+    "level": "written",
+    "note_ja": "描写向きの語。会話では look closely や「近づいてよく見た」で表すことが多い。",
+    "spoken_en": "I had to get really close to see it."
+  },
+  "squint": {
+    "level": "spoken",
+    "note_ja": "まぶしい・見えない時の話で会話にも普通に出る。",
+    "spoken_en": "I was squinting the whole time without my glasses."
+  },
+  "notice": {
+    "level": "spoken",
+    "note_ja": "超基本語。気づいた？は Did you notice? でOK。",
+    "spoken_en": "Did you notice her new haircut?"
+  },
+  "spot": {
+    "level": "spoken",
+    "note_ja": "「見つけた！」のニュアンスで会話でも普通に使う。",
+    "spoken_en": "I spotted him in the crowd right away."
+  },
+  "scan": {
+    "level": "both",
+    "note_ja": "会話でも通じるが、くだけた場面では look around / look through のほうが自然なことが多い。",
+    "spoken_en": "I looked around the room for a seat."
+  },
+  "glimpse": {
+    "level": "written",
+    "note_ja": "catch a glimpse of は決まり文句として使うが、会話では「一瞬だけ見えた」と言うほうが普通。",
+    "spoken_en": "I only saw him for a second."
+  },
+  "observe": {
+    "level": "written",
+    "note_ja": "論文・報告書寄りのフォーマル語。会話では watch が普通。",
+    "spoken_en": "I was just watching the kids play."
+  },
+  "step": {
+    "level": "spoken",
+    "note_ja": "Step back（下がって）など指示・会話で日常的。",
+    "spoken_en": "Step back a little."
+  },
+  "slip": {
+    "level": "spoken",
+    "note_ja": "slip out / slip away（そっと抜ける）は会話でも自然。",
+    "spoken_en": "I slipped out of the meeting early."
+  },
+  "sneak": {
+    "level": "spoken",
+    "note_ja": "会話で超日常。米口語では過去形 snuck が普通。",
+    "spoken_en": "We snuck out of the house."
+  },
+  "creep": {
+    "level": "both",
+    "note_ja": "creep up on（忍び寄る）や creepy（キモい・ゾッとする）は超日常。歩き方の描写としては小説寄り。",
+    "spoken_en": "Don't creep up on me like that!"
+  },
+  "stride": {
+    "level": "written",
+    "note_ja": "堂々と歩く描写は小説寄り。会話では walk in like he owned the place（我が物顔で入ってきた）などで表す。",
+    "spoken_en": "He walked in like he owned the place."
+  },
+  "storm": {
+    "level": "both",
+    "note_ja": "storm out / storm off（怒って出て行く）は会話でもそのまま使える便利な語。「怒って入ってきた」側の描写は小説っぽさが出る。",
+    "spoken_en": "She just stormed off."
+  },
+  "burst": {
+    "level": "both",
+    "note_ja": "burst out laughing / burst into tears は会話の超定番。「部屋に飛び込んできた」の描写は会話なら came running in が普通。",
+    "spoken_en": "Everyone burst out laughing."
+  },
+  "stumble": {
+    "level": "spoken",
+    "note_ja": "つまずいた話も、偶然見つけた（stumbled across）も会話でOK。",
+    "spoken_en": "I stumbled across this great café."
+  },
+  "stagger": {
+    "level": "both",
+    "note_ja": "「酔ってフラフラ帰った」のような話は会話でも stagger home でOK。伝達描写のタグとしては小説寄り。",
+    "spoken_en": "He staggered home after the party."
+  },
+  "shuffle": {
+    "level": "both",
+    "note_ja": "曲やカードのシャッフルは日常語。歩き方の細かい描写は小説寄りで、会話では drag one's feet とも。",
+    "spoken_en": "He was dragging his feet."
+  },
+  "wander": {
+    "level": "spoken",
+    "note_ja": "「ぶらぶらした」は会話でそのまま使える。",
+    "spoken_en": "We just wandered around the city."
+  },
+  "drift": {
+    "level": "both",
+    "note_ja": "drift off（うとうとする）は会話で普通。「漂う」系の描写は書き言葉寄り。",
+    "spoken_en": "I drifted off during the movie."
+  },
+  "rush": {
+    "level": "spoken",
+    "note_ja": "急いでる系の話で会話に頻出。No rush.（急がなくていいよ）も定番。",
+    "spoken_en": "I rushed to the station."
+  },
+  "dash": {
+    "level": "both",
+    "note_ja": "英口語の I've got to dash!（もう行かなきゃ）は日常。走る動作自体は run で言うのが基本。",
+    "spoken_en": "I've got to dash!"
+  },
+  "flee": {
+    "level": "written",
+    "note_ja": "ニュース・物語の語。会話では run away / get out が普通。",
+    "spoken_en": "They just ran away."
+  },
+  "escape": {
+    "level": "spoken",
+    "note_ja": "基本語。脱出ゲーム（escape room）でおなじみ。",
+    "spoken_en": "We barely escaped the rain."
+  },
+  "approach": {
+    "level": "both",
+    "note_ja": "少し硬め。会話では come up to / walk up to（近づいてくる）が自然。",
+    "spoken_en": "Some guy came up to me on the street."
+  },
+  "retreat": {
+    "level": "written",
+    "note_ja": "軍事・描写の語。会話では back off / go back。",
+    "spoken_en": "I just backed off."
+  },
+  "march": {
+    "level": "both",
+    "note_ja": "デモ行進は日常ニュース語。「ずかずか入って行った」も march right in で会話OK。",
+    "spoken_en": "She marched right in and complained."
+  },
+  "limp": {
+    "level": "spoken",
+    "note_ja": "「足引きずってるけどどうしたの？」のように会話で普通に使う。",
+    "spoken_en": "He's limping — what happened?"
+  },
+  "grab": {
+    "level": "spoken",
+    "note_ja": "超日常語。grab a coffee / grab a bite は会話の定番。",
+    "spoken_en": "Let's grab a coffee."
+  },
+  "grasp": {
+    "level": "written",
+    "note_ja": "物理でも硬めの語。会話では grab / hold が普通。",
+    "spoken_en": "He grabbed the handle."
+  },
+  "snatch": {
+    "level": "both",
+    "note_ja": "英では日常寄り（ひったくり＝bag snatching）。米会話では grab で言うことが多い。",
+    "spoken_en": "Someone grabbed my phone."
+  },
+  "seize": {
+    "level": "written",
+    "note_ja": "法律・ニュースの語（差し押さえる・掌握する）。会話では grab / take。",
+    "spoken_en": "He grabbed my arm."
+  },
+  "pick": {
+    "level": "spoken",
+    "note_ja": "超基本語。pick up は会話最頻出クラス。",
+    "spoken_en": "Can you pick me up at seven?"
+  },
+  "pluck": {
+    "level": "both",
+    "note_ja": "眉を抜く（pluck my eyebrows）・弦をはじくは日常。それ以外の「つまみ取る」は書き言葉寄り。",
+    "spoken_en": "I plucked my eyebrows this morning."
+  },
+  "scoop": {
+    "level": "spoken",
+    "note_ja": "アイスも子どもも scoop up でOK。日常語。",
+    "spoken_en": "He scooped up the kid and ran."
+  },
+  "fetch": {
+    "level": "both",
+    "note_ja": "英では日常語（犬に Fetch!）。米会話では go get が普通。",
+    "spoken_en": "Can you go get some water?"
+  },
+  "hold": {
+    "level": "spoken",
+    "note_ja": "超基本語。Hold on!（待って）も日常定番。",
+    "spoken_en": "Can you hold this for a second?"
+  },
+  "grip": {
+    "level": "both",
+    "note_ja": "名詞の「グリップ」は日常。動詞は描写寄りで、会話では hold (on) tight が普通。",
+    "spoken_en": "Hold on tight!"
+  },
+  "clutch": {
+    "level": "written",
+    "note_ja": "小説の緊迫した場面の常連。会話では hold tight / hang on to。",
+    "spoken_en": "She was holding her bag really tight."
+  },
+  "cradle": {
+    "level": "written",
+    "note_ja": "優しく抱える情景描写の語。会話では hold gently などで十分。",
+    "spoken_en": "She was holding the baby so gently."
+  },
+  "carry": {
+    "level": "spoken",
+    "note_ja": "超基本語。持ち運び全般はこれ。",
+    "spoken_en": "I'll carry that for you."
+  },
+  "drag": {
+    "level": "spoken",
+    "note_ja": "「無理やり連れて行く」の比喩も会話で超自然。",
+    "spoken_en": "I had to drag him out of bed."
+  },
+  "haul": {
+    "level": "both",
+    "note_ja": "米口語では「重い荷物を運ぶ」で普通に使う。買い物動画の haul（爆買い品紹介）も日常語化。",
+    "spoken_en": "We hauled all the boxes upstairs."
+  },
+  "touch": {
+    "level": "spoken",
+    "note_ja": "超基本語。Don't touch!（触らないで）は日常。",
+    "spoken_en": "Don't touch that!"
+  },
+  "tap": {
+    "level": "spoken",
+    "note_ja": "スマホ操作の標準語。「タップして」はそのまま。",
+    "spoken_en": "Just tap the screen."
+  },
+  "pat": {
+    "level": "spoken",
+    "note_ja": "肩や頭をぽんぽん。会話でも普通。",
+    "spoken_en": "He patted me on the back."
+  },
+  "poke": {
+    "level": "spoken",
+    "note_ja": "つつく・ほじる系の日常語。Stop poking me!（つつかないで）。",
+    "spoken_en": "Stop poking me!"
+  },
+  "stroke": {
+    "level": "both",
+    "note_ja": "英では犬を撫でるのに日常使い。米会話では pet が普通。",
+    "spoken_en": "Can I pet your dog?"
+  },
+  "slap": {
+    "level": "spoken",
+    "note_ja": "平手でパシッ。会話でもそのまま。",
+    "spoken_en": "She slapped him across the face."
+  },
+  "punch": {
+    "level": "spoken",
+    "note_ja": "パンチはそのまま日常語。",
+    "spoken_en": "He punched the wall."
+  },
+  "smack": {
+    "level": "spoken",
+    "note_ja": "特に英口語で日常的。子どもをパチンと叱る意味でも。",
+    "spoken_en": "He smacked the table and laughed."
+  },
+  "shove": {
+    "level": "spoken",
+    "note_ja": "Stop shoving!（押すなよ！）は満員電車・行列の定番。",
+    "spoken_en": "Stop shoving!"
+  },
+  "put": {
+    "level": "spoken",
+    "note_ja": "超基本語。置く・入れる・付けるを幅広くカバー。",
+    "spoken_en": "Just put it anywhere."
+  },
+  "place": {
+    "level": "written",
+    "note_ja": "丁寧・フォーマル寄り（接客や説明書）。会話では put で十分。",
+    "spoken_en": "Just put it on the table."
+  },
+  "set": {
+    "level": "spoken",
+    "note_ja": "set the alarm / set it down など会話で日常的。",
+    "spoken_en": "I set the alarm for six."
+  },
+  "drop": {
+    "level": "spoken",
+    "note_ja": "落とすだけでなく drop by（寄る）/ drop off（降ろす）も会話定番。",
+    "spoken_en": "I'll drop you off at the station."
+  },
+  "toss": {
+    "level": "spoken",
+    "note_ja": "米口語で「ポイっと投げて」の定番。",
+    "spoken_en": "Toss me the keys."
+  },
+  "fling": {
+    "level": "written",
+    "note_ja": "勢いよく投げる描写の語。会話では throw が普通。",
+    "spoken_en": "He just threw his bag on the bed."
+  },
+  "hurl": {
+    "level": "written",
+    "note_ja": "力任せに投げつける描写語（hurl insults は定型）。会話では throw、英口語なら chuck。",
+    "spoken_en": "He threw a rock at the window."
+  },
+  "dump": {
+    "level": "spoken",
+    "note_ja": "どさっと捨てる、そして dump someone（フる）は超口語。",
+    "spoken_en": "She dumped him last week."
+  },
+  "break": {
+    "level": "spoken",
+    "note_ja": "超基本語。壊す・破る・折るを幅広くカバー。",
+    "spoken_en": "I broke my phone again."
+  },
+  "crack": {
+    "level": "spoken",
+    "note_ja": "crack an egg / crack a joke など会話で日常的。",
+    "spoken_en": "He cracked a joke and everyone laughed."
+  },
+  "smash": {
+    "level": "spoken",
+    "note_ja": "粉砕系の日常語。英口語では You smashed it!（最高だったよ！）と褒め言葉にも。",
+    "spoken_en": "Someone smashed the window."
+  },
+  "shatter": {
+    "level": "both",
+    "note_ja": "ガラスが粉々、は会話OK。「夢を打ち砕く」系の比喩は書き言葉寄り。",
+    "spoken_en": "The glass shattered everywhere."
+  },
+  "tear": {
+    "level": "spoken",
+    "note_ja": "紙や服をビリッ。会話でそのまま。",
+    "spoken_en": "I tore my jeans."
+  },
+  "rip": {
+    "level": "spoken",
+    "note_ja": "ビリッと破る。rip-off（ぼったくり）は超口語。",
+    "spoken_en": "That's a total rip-off!"
+  },
+  "slice": {
+    "level": "spoken",
+    "note_ja": "料理の日常語。スライスはそのまま。",
+    "spoken_en": "Can you slice the bread?"
+  },
+  "chop": {
+    "level": "spoken",
+    "note_ja": "料理の日常語。みじん切りは chop up。",
+    "spoken_en": "Chop the onions really small."
+  },
+  "eat": {
+    "level": "spoken",
+    "note_ja": "超基本語。",
+    "spoken_en": "Have you eaten yet?"
+  },
+  "bite": {
+    "level": "spoken",
+    "note_ja": "かじる・ひと口は会話でそのまま。grab a bite（軽く食べる）も定番。",
+    "spoken_en": "Can I have a bite?"
+  },
+  "chew": {
+    "level": "spoken",
+    "note_ja": "ガムを噛む、よく噛んで、は会話でそのまま。",
+    "spoken_en": "Chew your food properly."
+  },
+  "swallow": {
+    "level": "spoken",
+    "note_ja": "飲み込む動作の基本語。薬の話でも日常。",
+    "spoken_en": "I can't swallow pills."
+  },
+  "gulp": {
+    "level": "both",
+    "note_ja": "gulp down（一気飲み）は会話OK。緊張でごくり、は描写寄り。",
+    "spoken_en": "He gulped down his coffee and ran."
+  },
+  "sip": {
+    "level": "spoken",
+    "note_ja": "ちびちび飲む・ひと口飲むは会話でそのまま。",
+    "spoken_en": "She was sipping her tea."
+  },
+  "nibble": {
+    "level": "spoken",
+    "note_ja": "ちょこちょこかじる。軽い響きで会話向き。",
+    "spoken_en": "She was just nibbling on a cookie."
+  },
+  "devour": {
+    "level": "both",
+    "note_ja": "会話では wolf down（がっつく）や「一瞬で食べた」が普通。本を devour する比喩は書き言葉寄り。",
+    "spoken_en": "He wolfed down his lunch."
+  },
+  "smile": {
+    "level": "spoken",
+    "note_ja": "超基本語。",
+    "spoken_en": "Why are you smiling?"
+  },
+  "grin": {
+    "level": "spoken",
+    "note_ja": "ニカッと笑うは会話でも普通に使う。",
+    "spoken_en": "He was grinning from ear to ear."
+  },
+  "smirk": {
+    "level": "spoken",
+    "note_ja": "「そのニヤニヤやめな」= Wipe that smirk off your face. は口語定番。",
+    "spoken_en": "Wipe that smirk off your face."
+  },
+  "laugh": {
+    "level": "spoken",
+    "note_ja": "超基本語。",
+    "spoken_en": "Don't laugh!"
+  },
+  "chuckle": {
+    "level": "both",
+    "note_ja": "会話だとやや文学的・落ち着いた響き。くだけて言うなら laugh a little で十分。",
+    "spoken_en": "I laughed a little."
+  },
+  "giggle": {
+    "level": "spoken",
+    "note_ja": "クスクス笑いは会話でそのまま。",
+    "spoken_en": "The girls were giggling in the back."
+  },
+  "sob": {
+    "level": "both",
+    "note_ja": "「泣きじゃくってた」は会話でも sobbing でOK。伝達タグ（\"...,\" she sobbed）は小説寄り。",
+    "spoken_en": "She was sobbing on the phone."
+  },
+  "weep": {
+    "level": "written",
+    "note_ja": "詩・聖書・小説の語。会話では cry 一択でOK。",
+    "spoken_en": "She was crying her eyes out."
+  },
+  "think": {
+    "level": "spoken",
+    "note_ja": "超基本語。",
+    "spoken_en": "Let me think about it."
+  },
+  "realize": {
+    "level": "spoken",
+    "note_ja": "「気づいたんだけど」は会話頻出。I just realized... が定番。",
+    "spoken_en": "I just realized I left my phone."
+  },
+  "recall": {
+    "level": "written",
+    "note_ja": "ビジネス・フォーマル寄り。会話では remember が普通。",
+    "spoken_en": "I can't remember his name."
+  },
+  "wonder": {
+    "level": "spoken",
+    "note_ja": "I was wondering...（〜かなと思って）は丁寧な依頼の口語定番。",
+    "spoken_en": "I was wondering if you could help me."
+  },
+  "guess": {
+    "level": "spoken",
+    "note_ja": "I guess（だろうね）は米口語の超定番。",
+    "spoken_en": "I guess you're right."
+  },
+  "grasp_cognition": {
+    "level": "written",
+    "note_ja": "「理解する」の硬い語。会話では get が圧倒的（I don't get it.＝わからない）。",
+    "spoken_en": "I don't get it."
+  }
+}

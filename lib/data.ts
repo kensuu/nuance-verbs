@@ -4,9 +4,25 @@
 // ============================================================
 
 import verbsJson from "@/data/verbs.json";
-import type { Card, Category, StudyItem, Verb, VerbsData } from "./types";
+import registerJson from "@/data/register.json";
+import type {
+  Card,
+  Category,
+  RegisterInfo,
+  StudyItem,
+  Verb,
+  VerbsData,
+} from "./types";
 
 const data = verbsJson as VerbsData;
+
+// 使用域情報（話し言葉/書き言葉）を動詞に結合する。
+// verbs.json を差し替えても register.json は残る分離構成。
+const registerMap = registerJson as Record<string, RegisterInfo>;
+for (const v of data.verbs) {
+  const r = registerMap[v.id];
+  if (r) v.register = r;
+}
 
 /** 全動詞 */
 export function getVerbs(): Verb[] {
